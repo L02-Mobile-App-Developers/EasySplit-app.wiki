@@ -18,6 +18,6 @@ To achieve this purpose, the project focuses on the following key objectives:
 
 * **Simplify Debt Management:** Provide an intuitive interface where users can log expenses and have balances calculated instantly, removing the need for manual math.
 * **Enhance Group Transparency:** Maintain a real-time, synchronized history of all transactions so every member has access to the same "source of truth," reducing disputes and misunderstandings.
-* **Activity-Centric Organization:** Structure expenses around specific events—such as trips, shared meals, or household bills—to provide better context and easier navigation of spending history.
+* **Activity-Centric Organization:** Structure expenses around specific events such as trips, shared meals, or household bills to provide better context and easier navigation of spending history.
 * **Optimize for Student Workflows:** Tailor the user experience to the specific needs of students and small teams, focusing on speed, ease of use, and essential features.
 * **Establish a Scalable Foundation:** Deliver a robust **Minimum Viable Product (MVP)** that solves core problems while allowing for future integration of advanced analytics and payment systems.
