@@ -28,6 +28,8 @@ This document outlines the user interaction flows for the three most critical fe
 **Description:** This is the most frequent action. The flow must be frictionless to encourage users to log expenses immediately.
 
 
+
+
 ### Step-by-Step Interaction
 
 1. **Trigger:** Inside the group, the user taps the prominent "Add Expense" (+ button).  
