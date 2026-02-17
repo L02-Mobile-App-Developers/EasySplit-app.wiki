@@ -1,3 +1,54 @@
-## TODO
-- Create and include user flow diagrams for at least two of the most crucial MVP features.
-- Show how typical users will interact with these features step-by-step.
+# 5. User Flows - EasySplit
+
+This document outlines the user interaction flows for the three most critical features of the EasySplit MVP. These flows represent the **Setup**, the **Action**, and the **Result** — the complete lifecycle of a shared expense.
+
+---
+
+## 1. Create Group & Add Members (Feature 3.1)
+
+**Type:** The Setup  
+**Description:** This is the entry point. A user cannot use the app without first establishing a context (the group).
+
+
+### Step-by-Step Interaction
+
+1. **Initiate:** The user opens the app and taps the primary "Create Group" button.  
+2. **Define:** The user names the group (e.g., "Ski Trip") and selects a category (optional).  
+3. **Populate:** The user adds members. In an MVP, this is usually done by selecting contacts or typing names manually.  
+4. **Confirm:** The user reviews the list and hits "Create."  
+5. **Success:** The system initializes the database entry, and the user is dropped directly into the empty Group Dashboard, ready to add expenses.
+
+---
+
+## 2. Add Expense & Equal Split (Feature 3.2)
+
+**Type:** The Action  
+**Description:** This is the most frequent action. The flow must be frictionless to encourage users to log expenses immediately.
+
+
+### Step-by-Step Interaction
+
+1. **Trigger:** Inside the group, the user taps the prominent "Add Expense" (+ button).  
+2. **Input:** The user types the cost (e.g., "$100") and what it was for (e.g., "Grocery Run").  
+3. **Payer Selection:** The app defaults to "You paid," but the user can change this if they are logging it on behalf of someone else.  
+4. **Split Logic:** The app defaults to "Split Equally" among all group members. The user can uncheck members who didn't participate.  
+5. **Validation:** The system divides the amount by the number of selected participants.  
+6. **Commit:** The user saves the expense, triggering the backend debt calculation.
+
+---
+
+## 3. Debt Summary View (Feature 3.4)
+
+**Type:** The Result  
+**Description:** This provides the "truth" of the application. It translates raw data into actionable insights (who owes whom).
+
+
+### Step-by-Step Interaction
+
+1. **Navigation:** The user switches from the "Activity" view to the "Balances" view.  
+2. **Overview:** The user sees a high-level list of members with net balances (e.g., Alice +$50, Bob -$50).  
+3. **Drill Down:** The user taps on a member to see exactly who they owe.  
+4. **Clarity:** The system displays the calculated result clearly (e.g., "Bob owes Alice $25").  
+5. **Verification:** The user uses this information to make real-world payments outside the app.
+
+---
