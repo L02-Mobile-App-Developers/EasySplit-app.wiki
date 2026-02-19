@@ -8,8 +8,9 @@ This document outlines the user interaction flows for the three most critical fe
 
 **Type:** The Setup  
 **Description:** This is the entry point. A user cannot use the app without first establishing a context (the group).
-
+<p align="center">
 <img src="https://github.com/user-attachments/assets/2734931f-9f1a-463f-b91a-4ac4c0307d60" width="400"/>
+</p>
 
 ### Step-by-Step Interaction
 
@@ -28,7 +29,7 @@ This document outlines the user interaction flows for the three most critical fe
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/60905415-9b65-44e6-9c85-8dd0eca6d5d8" width="600"/>
+  <img src="https://github.com/user-attachments/assets/60905415-9b65-44e6-9c85-8dd0eca6d5d8" width="400"/>
 </p>
 
 
