@@ -27,6 +27,9 @@ This document outlines the user interaction flows for the three most critical fe
 **Description:** This is the most frequent action. The flow must be frictionless to encourage users to log expenses immediately.
 
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/60905415-9b65-44e6-9c85-8dd0eca6d5d8" width="600"/>
+</p>
 
 
 ### Step-by-Step Interaction
