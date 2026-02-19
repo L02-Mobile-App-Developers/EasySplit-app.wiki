@@ -49,6 +49,11 @@ This document outlines the user interaction flows for the three most critical fe
 **Type:** The Result  
 **Description:** This provides the "truth" of the application. It translates raw data into actionable insights (who owes whom).
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a4480ed4-42a1-4678-9503-68ecc9a188c2" width="400"/>
+</p>
+
+
 
 ### Step-by-Step Interaction
 
