@@ -1,6 +1,6 @@
 # 5. User Flows - EasySplit
 
-This document outlines the user interaction flows for the three most critical features of the EasySplit MVP. These flows represent the **Setup**, the **Action**, and the **Result** — the complete lifecycle of a shared expense.
+This document outlines the user interaction flows for the three critical features of the EasySplit MVP. These flows represent the **Setup**, the **Action**, and the **Result** — the complete lifecycle of a shared expense.
 
 ---
 
