@@ -57,10 +57,10 @@ This document outlines the user interaction flows for the three most critical fe
 
 ### Step-by-Step Interaction
 
-1. **Navigation:** The user switches from the "Activity" view to the "Balances" view.  
-2. **Overview:** The user sees a high-level list of members with net balances (e.g., Alice +$50, Bob -$50).  
-3. **Drill Down:** The user taps on a member to see exactly who they owe.  
-4. **Clarity:** The system displays the calculated result clearly (e.g., "Bob owes Alice $25").  
-5. **Verification:** The user uses this information to make real-world payments outside the app.
+1. **Navigation:** The user navigates from the "Activity" tab to the "Balances" tab.
+2. **Overview:** The system displays a high-level summary of all group members alongside their calculated net balances (e.g., Alice: +$50, Bob: -$50).  
+3. **Drill Down:** The user selects (taps on) a specific member's profile to view their detailed debt breakdown.  
+4. **Clarity:** The system presents the simplified debt relationships, explicitly stating who owes whom and the exact amount (e.g., "Bob owes Alice $25"). 
+5. **Resolution (External):** The user utilizes this presented information to settle debts manually outside the application (e.g., via bank transfer or cash).
 
 ---
