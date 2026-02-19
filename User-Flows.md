@@ -9,8 +9,7 @@ This document outlines the user interaction flows for the three most critical fe
 **Type:** The Setup  
 **Description:** This is the entry point. A user cannot use the app without first establishing a context (the group).
 
-<img width="521" height="1001" alt="UD drawio" src="https://github.com/user-attachments/assets/2734931f-9f1a-463f-b91a-4ac4c0307d60" />
-
+<img src="https://github.com/user-attachments/assets/2734931f-9f1a-463f-b91a-4ac4c0307d60" width="400"/>
 
 ### Step-by-Step Interaction
 
