@@ -30,13 +30,19 @@
 - Hiển thị rõ ai nợ ai và bao nhiêu
 - Cập nhật công nợ theo thời gian thực
 - Lưu lịch sử giao dịch minh bạch
-- Giảm thời gian tính toán từ ~15 phút xuống <2 phút
+- Giảm thời gian tính toán từ ~15 phút xuống <2 phút (giảm gần 85%)
 - Giảm tranh cãi tài chính trong nhóm
 
 ### Điểm khác biệt
 - Giao diện tiếng Việt, đơn giản
 - Tối ưu cho nhóm nhỏ (3–8 người)
 - Phù hợp môi trường sinh viên
+
+### Metrics
+- Avg time to split bill < 2 phút
+- Error rate = 0%
+- Satisfaction score (survey) ≥ 8/10
+- Tỷ lệ người dùng quay lại ≥ 60%
 
 ---
 
@@ -48,23 +54,27 @@
 - Truyền miệng
 - QR code tải app
 
-### KPI
-- Cost per user: gần như 0
-- Conversion download → đăng ký: ~70%
-- MAU / Registered user: ~60%
+### Metrics
+- Cost per user ≈ 0đ
+- Conversion download → đăng ký ≥ 65%
+- Organic acquisition rate = 100%
+- Referral rate ≥ 20%
 
 ---
 
 ## 4. Customer Relationships
 
+### Hoạt động
 - Hỗ trợ qua Messenger/Zalo
-- Thu thập feedback qua Google Form
-- Cập nhật phiên bản theo góp ý người dùng
+- Thu thập feedback Google Form
+- Cập nhật version mỗi 2–3 tuần
 - Free trial Premium 7 ngày
 
-### Retention mục tiêu
-- D7 Retention: 50%
-- D30 Retention: 35%
+### Retention Metrics
+- D1 Retention ≥ 70%
+- D7 Retention ≥ 50%
+- D30 Retention ≥ 35%
+- Churn rate ≤ 10%/tháng
 
 ---
 
@@ -89,38 +99,59 @@ Doanh thu tháng:
 Doanh thu 1 học kỳ (5 tháng):
 ≈ 9.500.000đ
 
-(Mục tiêu chủ yếu để minh họa mô hình kinh doanh)
+### Financial Metrics
+- ARPU = 19.000 × 5% = 950đ/user/tháng
+- LTV (5 tháng) = 95.000đ/premium user
+- Break-even: 50 premium users
 
 ---
 
 ## 6. Key Resources
 
-- 3–4 sinh viên phát triển
+### Nguồn lực
+- 3–4 sinh viên dev
 - 1 giảng viên hướng dẫn
-- Server (Render / Firebase free tier)
+- Server free tier
 - PostgreSQL Database
-- GitHub repository
-- Figma thiết kế UI
+- GitHub, Figma
+
+### Metrics
+- Development time: 8–10 tuần
+- Uptime ≥ 95%
+- Server cost ≤ 300.000đ/tháng
+- Response time < 500ms
 
 ---
 
 ## 7. Key Activities
 
-- Phân tích yêu cầu hệ thống
+### Hoạt động chính
 - Thiết kế database
-- Xây dựng thuật toán chia tiền & tối ưu công nợ
+- Xây dựng thuật toán tối ưu công nợ
 - Phát triển backend & frontend
 - Testing & sửa lỗi
-- Theo dõi metrics (MAU, số giao dịch)
+- Tracking metrics
+
+### Metrics
+- 360 giao dịch/tháng (120 MAU × 3 giao dịch)
+- Avg transaction per user = 3/tháng
+- Bug fix turnaround ≤ 3 ngày
+- Release cycle: 2–3 tuần/lần
 
 ---
 
 ## 8. Key Partners
 
+### Đối tác
 - Giảng viên môn học
 - Sinh viên beta test
 - Lớp/khoa hỗ trợ truyền thông
-- Nhà cung cấp cloud (Render, Firebase)
+- Nhà cung cấp cloud
+
+### Metrics
+- 20–30 beta testers
+- ≥ 50 feedback submissions
+- 1–2 buổi demo chính thức
 
 ---
 
@@ -132,6 +163,11 @@ Doanh thu 1 học kỳ (5 tháng):
 | Domain (nếu có) | ~300.000đ/năm |
 | Công cụ phát triển | Miễn phí |
 | Tổng chi phí 1 học kỳ | < 1.000.000đ |
+
+### Cost Metrics
+- CAC ≈ 0đ
+- Monthly operating cost ≤ 300.000đ
+- Cost per active user ≤ 2.500đ/tháng
 
 ---
 
