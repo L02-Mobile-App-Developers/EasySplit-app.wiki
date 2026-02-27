@@ -193,3 +193,4 @@ EasySplit là ứng dụng chia tiền nhóm dành cho sinh viên trong trườn
 - Có KPI đo lường cụ thể
 - Có mô hình doanh thu minh họa
 - Có khả năng mở rộng trong tương lai
+<img width="1200" height="640" alt="BusinessCanvas" src="https://github.com/user-attachments/assets/67bc0416-8c36-4d78-9006-1b54c23d771c" />
