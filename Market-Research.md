@@ -1,3 +1,5 @@
+# 🔍 Nghiên Cứu Thị Trường
+
 ## 1. Tổng quan
 
 Các ứng dụng chia tiền nhóm hiện được sử dụng rộng rãi bởi sinh viên, nhóm du lịch và nhóm làm việc nhỏ. Thị trường đã có nhiều sản phẩm trưởng thành với các chức năng như ghi nhận chi phí, tính công nợ và đồng bộ dữ liệu.
