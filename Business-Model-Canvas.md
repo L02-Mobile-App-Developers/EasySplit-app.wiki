@@ -1,9 +1,3 @@
-# 📈 Business Model Canvas - EasySplit
-
-## Ứng dụng chia tiền nhóm cho sinh viên và nhóm nhỏ
-
----
-
 ## 1. 👥 Customer Segments
 
 ### Phân khúc chính
