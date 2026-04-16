@@ -1,67 +1,72 @@
 # EasySplit
 
-Simple, transparent expense sharing for students and small groups.
+## 💡 Giới thiệu nhanh
+
+**EasySplit** là ứng dụng giúp nhóm bạn chia tiền minh bạch, tính công nợ tự động và theo dõi lịch sử chi tiêu tại một nơi duy nhất.
+
+Mục tiêu của sản phẩm là giảm nhầm lẫn khi chia tiền, hạn chế tranh cãi và tiết kiệm thời gian so với cách ghi chú thủ công.
 
 ---
 
-## What is EasySplit?
+## ❓ EasySplit giải quyết vấn đề gì?
 
-EasySplit is a web application that helps groups track shared expenses, calculate balances automatically, and clearly see who owes whom.
+Việc quản lý chi tiêu nhóm thường gặp các vấn đề:
 
-It removes the need for manual calculations, scattered notes, or confusing chat messages.
+- Ghi chép rải rác ở nhiều nơi (chat, note, giấy)
+- Tính toán thủ công dễ sai
+- Khó biết chính xác ai đang nợ ai
+- Thiếu lịch sử rõ ràng để đối soát
 
----
-
-## Why EasySplit?
-
-Managing group expenses is often frustrating:
-- Expenses are recorded in different places
-- Calculations are done manually and can be wrong
-- Payment history is hard to track
-- Group members may misunderstand balances
-
-EasySplit provides one place to manage everything clearly and fairly.
+EasySplit gom toàn bộ dữ liệu vào một luồng thống nhất: **thêm khoản chi -> hệ thống tự tính -> hiển thị công nợ rõ ràng**.
 
 ---
 
-## Core Features
+## 🚀 Tính năng cốt lõi
 
-- Create groups and add members  
-- Record shared expenses  
-- Split bills equally or custom  
-- Automatic balance calculation  
-- Clear payment and expense history  
-
----
-
-## Target Users
-
-EasySplit is designed for:
-- Students  
-- Travel groups  
-- Shared apartments  
-- Small teams  
+- 👥 Tạo nhóm và thêm thành viên
+- 🧾 Ghi nhận khoản chi chung
+- ⚖️ Chia đều chi phí cho các thành viên tham gia
+- 🧠 Tự động tính công nợ sau mỗi giao dịch
+- 📊 Xem tổng quan ai nợ ai, nợ bao nhiêu
+- 🕒 Lưu lịch sử chi tiêu minh bạch theo thời gian
 
 ---
 
-## Product Vision
+## 🎯 Người dùng mục tiêu
 
-Build a lightweight, intuitive tool that makes group expense tracking fast, transparent, and stress-free.
-
----
-
-## Project Status
-
-Current stage: Planning & Development
+- Sinh viên sống chung, làm project nhóm
+- Nhóm bạn đi ăn uống, du lịch
+- Nhóm nhỏ cần quản lý chi tiêu thường xuyên
 
 ---
 
-## Documentation
+## 🧭 Tầm nhìn sản phẩm
 
-To be Updated....
+Xây dựng một công cụ chia tiền **nhẹ, dễ dùng, rõ ràng**, giúp mọi nhóm xử lý tài chính chung nhanh chóng và công bằng.
 
 ---
 
-## Team
+## 📌 Trạng thái dự án
 
-EasySplit is developed as a practical project focused on building real-world software engineering skills.
+- Giai đoạn hiện tại: **Lập kế hoạch và phát triển MVP**
+- Phạm vi ưu tiên: tập trung giải quyết bài toán chia tiền cốt lõi trước
+
+---
+
+## 📚 Điều hướng tài liệu wiki
+
+- [Tổng quan dự án](Project-Overview)
+- [Nghiên cứu thị trường](Market-Research)
+- [MVP và mức độ ưu tiên](MVP-Features-&-Priority)
+- [Luồng người dùng](User-Flows)
+- [Business Model Canvas](Business-Model-Canvas)
+
+---
+
+## 👨‍💻 Nhóm phát triển
+
+EasySplit được thực hiện như một dự án thực hành, tập trung vào:
+
+- Tư duy sản phẩm
+- Thiết kế hệ thống
+- Kỹ năng phát triển phần mềm thực tế
