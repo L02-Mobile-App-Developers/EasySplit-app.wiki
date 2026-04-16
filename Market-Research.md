@@ -1,194 +1,199 @@
-## 1. Overview
-Group expense management and bill-splitting applications are widely used by students, travelers, and teams to track shared costs and settle debts. The market already includes several mature solutions that provide expense tracking, debt calculation, and payment integration.
+## 1. Tổng quan
 
-This document summarizes key competitors and identifies opportunities for differentiation for the EasySplit application.
+Các ứng dụng chia tiền nhóm hiện được sử dụng rộng rãi bởi sinh viên, nhóm du lịch và nhóm làm việc nhỏ. Thị trường đã có nhiều sản phẩm trưởng thành với các chức năng như ghi nhận chi phí, tính công nợ và đồng bộ dữ liệu.
+
+Tài liệu này tổng hợp đối thủ chính và xác định cơ hội khác biệt cho EasySplit.
 
 ---
 
-## 2. Existing Products in the Market
+## 2. Sản phẩm hiện có trên thị trường
 
 ### 2.1 Splitwise
-**Description:**  
-A widely used expense-sharing application that allows users to create groups, record expenses, and track balances.
 
-**Key Features**
-- Automatic debt calculation
-- Group expense tracking
-- Payment reminders
-- Multi-currency support
-- Mobile and web platforms
+**Mô tả:** Ứng dụng chia tiền phổ biến, hỗ trợ tạo nhóm, ghi chi tiêu và theo dõi số dư.
 
-**Strengths**
-- Large user base and proven reliability
-- Good synchronization across devices
+**Tính năng chính**
 
-**Limitations**
-- Many advanced features require a paid plan
-- Interface may feel complex for small groups
+- Tự động tính công nợ
+- Quản lý chi phí theo nhóm
+- Nhắc thanh toán
+- Hỗ trợ đa tiền tệ
+- Có cả mobile và web
+
+**Điểm mạnh**
+
+- Tệp người dùng lớn, độ tin cậy cao
+- Đồng bộ dữ liệu tốt giữa thiết bị
+
+**Hạn chế**
+
+- Nhiều tính năng nâng cao phải trả phí
+- Giao diện có thể hơi phức tạp với nhóm nhỏ
 
 ---
 
 ### 2.2 Tricount
-**Description:**  
-An expense-sharing tool commonly used for travel, events, and shared activities.
 
-**Key Features**
-- Expense tracking
-- Balance calculation
-- Offline support
-- Export to spreadsheet
+**Mô tả:** Công cụ chia tiền thường dùng cho du lịch, sự kiện và hoạt động ngắn hạn.
 
-**Strengths**
-- Simple and easy to start
-- Good for short-term group activities
+**Tính năng chính**
 
-**Limitations**
-- Limited analytics
-- Fewer advanced settlement features
+- Theo dõi chi tiêu
+- Tính số dư
+- Hỗ trợ offline
+- Xuất file bảng tính
+
+**Điểm mạnh**
+
+- Dễ bắt đầu, học nhanh
+- Phù hợp nhu cầu ngắn hạn
+
+**Hạn chế**
+
+- Phân tích dữ liệu còn hạn chế
+- Ít tùy chọn quyết toán nâng cao
 
 ---
 
 ### 2.3 Settle Up
-**Description:**  
-A cross-platform expense-sharing solution with visualization features.
 
-**Key Features**
-- Charts and spending summaries
-- Multi-currency support
-- Cloud synchronization
+**Mô tả:** Giải pháp chia tiền đa nền tảng, có tập trung vào trực quan dữ liệu.
 
-**Strengths**
-- Good visual reports
-- Supports larger groups
+**Tính năng chính**
 
-**Limitations**
-- Some features locked behind premium version
-- UI can be slightly complex
+- Biểu đồ và tổng hợp chi tiêu
+- Đa tiền tệ
+- Đồng bộ cloud
+
+**Điểm mạnh**
+
+- Báo cáo trực quan tốt
+- Hỗ trợ nhóm lớn
+
+**Hạn chế**
+
+- Một số tính năng bị khóa ở bản Premium
+- UI có thể hơi nặng với người dùng mới
 
 ---
 
 ### 2.4 Splittr
-**Description:**  
-A lightweight application designed mainly for travel expense sharing.
 
-**Key Features**
-- Simple expense logging
-- Offline functionality
-- Clean interface
+**Mô tả:** Ứng dụng nhẹ, tập trung chia tiền cho các chuyến đi.
 
-**Strengths**
-- Fast and minimal
-- Easy for beginners
+**Tính năng chính**
 
-**Limitations**
-- Limited collaboration features
-- Basic reporting only
+- Ghi khoản chi đơn giản
+- Hỗ trợ offline
+- Giao diện tối giản
+
+**Điểm mạnh**
+
+- Nhanh, ít thao tác
+- Dễ dùng cho người mới
+
+**Hạn chế**
+
+- Tính năng cộng tác hạn chế
+- Báo cáo ở mức cơ bản
 
 ---
 
 ### 2.5 Kittysplit
-**Description:**  
-A web-based bill-splitting tool that does not require user accounts.
 
-**Key Features**
-- Share expenses via link
-- Simple expense tracking
-- No installation required
+**Mô tả:** Công cụ web chia tiền qua link, không cần tạo tài khoản.
 
-**Strengths**
-- Very quick setup
-- Convenient for temporary groups
+**Tính năng chính**
 
-**Limitations**
-- Limited long-term tracking
-- Minimal analytics and automation
+- Chia sẻ chi tiêu qua link
+- Theo dõi khoản chi cơ bản
+- Dùng trực tiếp trên web
 
----
+**Điểm mạnh**
 
-## 3. Key Insights from the Market
+- Thiết lập rất nhanh
+- Tiện cho nhóm tạm thời
 
-### 3.1 Common Strengths Across Competitors
-Most applications provide:
-- Automatic debt calculation
-- Group expense tracking
-- Expense history
-- Multi-user collaboration
+**Hạn chế**
 
-These are considered baseline features that users expect.
+- Không phù hợp theo dõi dài hạn
+- Thiếu phân tích và tự động hóa
 
 ---
 
-### 3.2 Common Weaknesses Observed
-Several gaps appear across existing solutions:
+## 3. Insight thị trường
 
-1. Limited real-time collaboration in some tools  
-2. Interfaces that are complex for casual users  
-3. Poor organization of expenses by activity or event  
-4. Limited insights and analytics  
-5. Difficulty quickly understanding who owes whom  
+### 3.1 ✅ Điểm chung các đối thủ làm tốt
 
----
+Phần lớn sản phẩm đều có:
 
-## 4. Opportunities for EasySplit
+- Tự động tính công nợ
+- Quản lý chi tiêu theo nhóm
+- Lưu lịch sử giao dịch
+- Hỗ trợ nhiều người cùng tham gia
 
-Based on competitor analysis and identified pain points, EasySplit can differentiate itself in the following areas:
+Đây là bộ tính năng nền tảng mà người dùng mặc định kỳ vọng.
 
-### 4.1 Simplicity and User Experience
-- Design a clean, intuitive interface
-- Focus on fast entry and clear summaries
+### 3.2 ⚠️ Khoảng trống phổ biến
 
-**Impact:**  
-Reduces confusion and improves adoption among students.
+Các vấn đề còn tồn tại trên nhiều sản phẩm:
 
----
-
-### 4.2 Activity-Based Expense Organization
-- Group expenses by events such as meals, trips, or projects
-- Provide structured timelines
-
-**Impact:**  
-Users understand spending context more clearly.
+1. Cập nhật thời gian thực chưa đồng đều
+2. Trải nghiệm sử dụng còn phức tạp với người dùng phổ thông
+3. Tổ chức chi tiêu theo hoạt động chưa trực quan
+4. Insight dữ liệu còn hạn chế
+5. Khó nhìn nhanh ai nợ ai ngay tại màn hình tổng quan
 
 ---
 
-### 4.3 Real-Time Updates and Transparency
-- Instant synchronization
-- Clear dashboards showing balances and total spending
+## 4. Cơ hội khác biệt cho EasySplit
 
-**Impact:**  
-Reduces disputes and misunderstandings.
+### 4.1 ✨ Đơn giản hóa trải nghiệm
+
+- Giao diện sạch, thao tác ngắn
+- Tối ưu tốc độ nhập khoản chi và xem kết quả
+
+**Tác động:** giảm rào cản sử dụng cho sinh viên và nhóm nhỏ.
+
+### 4.2 🗂️ Tổ chức chi tiêu theo hoạt động
+
+- Gom chi phí theo ngữ cảnh: ăn uống, du lịch, project
+- Hiển thị timeline theo từng hoạt động
+
+**Tác động:** dễ hiểu bối cảnh phát sinh chi phí, đối soát nhanh hơn.
+
+### 4.3 🔄 Minh bạch và cập nhật gần thời gian thực
+
+- Đồng bộ dữ liệu nhanh
+- Màn hình tổng quan công nợ rõ ràng
+
+**Tác động:** giảm hiểu nhầm và tranh cãi trong nhóm.
+
+### 4.4 📜 Lịch sử giao dịch dễ kiểm tra
+
+- Log rõ người trả, người tham gia, số tiền, thời điểm
+- Dễ truy vết khi quyết toán cuối kỳ
+
+**Tác động:** tăng niềm tin và tính minh bạch.
+
+### 4.5 🎓 Tập trung phân khúc sinh viên
+
+- Kịch bản dùng thực tế: ăn chung, ở trọ, làm project
+- Ngôn ngữ và UX thân thiện với người dùng trẻ
+
+**Tác động:** tạo lợi thế định vị rõ ràng ở thị trường ngách.
 
 ---
 
-### 4.4 Detailed History and Audit Trail
-- Clear logs of expenses and payments
-- Easy-to-read change history
+## 5. Kết luận
 
-**Impact:**  
-Improves trust and transparency in groups.
+Thị trường chia tiền đã trưởng thành, nhưng vẫn còn nhiều cơ hội ở ba trục chính: **dễ dùng, minh bạch, và tổ chức dữ liệu theo ngữ cảnh**.
 
----
+EasySplit có thể cạnh tranh hiệu quả nếu kiên định với các định hướng:
 
-### 4.5 Student-Focused Features
-- Optimize workflows for:
-  - Shared meals
-  - Dorm expenses
-  - Group projects
+- Ưu tiên sự rõ ràng trong trải nghiệm
+- Cập nhật công nợ nhanh và nhất quán
+- Tổ chức chi tiêu theo hoạt động thực tế
+- Tập trung nhu cầu của sinh viên và nhóm nhỏ
 
-**Impact:**  
-Creates a strong niche focus and clear target audience.
-
----
-
-## 5. Conclusion
-
-The expense-sharing market is mature, but opportunities remain in usability, transparency, and structured expense organization.
-
-EasySplit can compete effectively by:
-- Prioritizing simplicity and clarity
-- Providing real-time updates
-- Organizing expenses by activities
-- Delivering better visualization and transparency
-- Targeting student and small-team use cases
-
-These differentiators address common user frustrations and provide a strong foundation for a practical, user-centered product.
+Đây là nền tảng tốt để phát triển một sản phẩm thực tế, dễ triển khai và có khả năng mở rộng.
