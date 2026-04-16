@@ -1,181 +1,154 @@
-# 4. Minimum Viable Product (MVP) – EasySplit
-## 1. MVP Objective
+# 🚀 MVP Features & Priority - EasySplit
 
-The goal of the first release is to solve the core problem:
+## 1. 🎯 Mục tiêu MVP
 
->People struggle to manage shared expenses manually, leading to calculation errors, confusion, and disputes.
+Mục tiêu bản phát hành đầu tiên là giải quyết vấn đề cốt lõi:
 
-The MVP focuses only on the essential features required to:
+> Người dùng gặp khó khăn khi chia tiền thủ công, dẫn đến sai số, nhầm lẫn và tranh cãi.
 
-- Record shared expenses
-- Automatically calculate debts
-- Provide transparency within a group
+MVP chỉ tập trung vào các chức năng thiết yếu để:
 
-Advanced features (statistics, payment integration, analytics, etc.) will be implemented after validating the core functionality.
+- Ghi nhận khoản chi chung
+- Tự động tính công nợ
+- Minh bạch thông tin tài chính trong nhóm
 
-## 2. Feature Prioritization – Impact–Effort Matrix
+Các tính năng nâng cao sẽ triển khai sau khi xác thực nhu cầu thực tế.
 
-We prioritized features using the Impact–Effort Matrix:
+---
 
-| Feature                    | Impact            | Effort    | Priority  |
-| -------------------------- | ----------------- | --------- | --------- |
-| Create Group & Add Members | High              | Low       | High      |
-| Add Expense (Equal Split)  | Very High         | Medium    | Very High |
-| Automatic Debt Calculation | Very High         | Medium    | Very High |
-| View Debt Summary          | High              | Low       | High      |
-| Expense History            | High              | Medium    | High      |
-| Custom Split               | Medium            | High      | Post-MVP  |
-| Analytics / Charts         | Medium            | High      | Post-MVP  |
-| Online Payment Integration | Low (early stage) | Very High | Not MVP   |
+## 2. 🧮 Ưu tiên tính năng theo ma trận Impact - Effort
 
-## 3. Core MVP Features
+| Tính năng                  | Tác động             | Nỗ lực     | Mức ưu tiên      |
+| -------------------------- | -------------------- | ---------- | ---------------- |
+| Tạo nhóm & thêm thành viên | Cao                  | Thấp       | Cao              |
+| Thêm khoản chi (chia đều)  | Rất cao              | Trung bình | Rất cao          |
+| Tự động tính công nợ       | Rất cao              | Trung bình | Rất cao          |
+| Xem tổng quan công nợ      | Cao                  | Thấp       | Cao              |
+| Lịch sử chi tiêu           | Cao                  | Trung bình | Cao              |
+| Chia tiền tùy chỉnh        | Trung bình           | Cao        | Sau MVP          |
+| Thống kê / biểu đồ         | Trung bình           | Cao        | Sau MVP          |
+| Tích hợp thanh toán online | Thấp (giai đoạn đầu) | Rất cao    | Chưa đưa vào MVP |
 
-### 3.1 Create Group & Add Members
+---
 
-**Description**
+## 3. ✅ Các tính năng cốt lõi trong MVP
 
-Users can:
+### 3.1 👥 Tạo nhóm & thêm thành viên
 
-- Create a group (e.g., Trip, Roommates, Project Team)
-- Add members to the group
+**Mô tả**
 
-**Justification**
+- Tạo nhóm mới (ví dụ: chuyến đi, nhóm ở trọ, nhóm project)
+- Thêm thành viên vào nhóm
 
-This is the foundation of the application.
-Without groups and members, shared expense management is impossible.
+**Lý do ưu tiên**
 
-**Impact**
+- Đây là nền tảng của toàn bộ hệ thống
+- Không có nhóm/thành viên thì không thể quản lý chi phí chung
 
-High – Enables all other features.
+**Tác động:** Cao  
+**Nỗ lực:** Thấp (CRUD cơ bản)
 
-**Effort**
+### 3.2 🧾 Thêm khoản chi (chia đều)
 
-Low – Basic CRUD operations.
+**Mô tả**
 
-### 3.2 Add Expense (Equal Split)
+- Nhập số tiền
+- Chọn người trả
+- Chọn người tham gia
+- Hệ thống tự chia đều cho các thành viên tham gia
 
-**Description**
+**Lý do ưu tiên**
 
-Users can:
+- Giải quyết trực tiếp pain point lớn nhất: tính tay dễ sai và mất thời gian
 
-- Enter expense amount
-- Select the payer
-- Select participating members
-- Automatically split equally among selected members
+**Tác động:** Rất cao  
+**Nỗ lực:** Trung bình (logic chia + kiểm tra dữ liệu)
 
-**Justification**
+### 3.3 ⚖️ Tự động tính công nợ (logic lõi)
 
-This directly solves the main pain point:
-Manual calculation is error-prone and time-consuming.
+**Mô tả**
 
-**Impact**
+- Tự động xác định ai nợ ai
+- Cập nhật số dư sau mỗi giao dịch
+- Tính lại công nợ khi có khoản chi mới
 
-Very High – Core user action.
+**Lý do ưu tiên**
 
-**Effort**
+- Đây là giá trị khác biệt cốt lõi của EasySplit
+- Giảm nhầm lẫn và xung đột khi quyết toán
 
-Medium – Requires calculation logic and data validation.
+**Tác động:** Rất cao  
+**Nỗ lực:** Trung bình (xử lý logic backend)
 
-### 3.3 Automatic Debt Calculation (Core Logic)
+### 3.4 📊 Màn hình tổng quan công nợ
 
-**Description**
+**Mô tả**
+Hiển thị rõ:
 
-The system automatically:
+- Tổng chi tiêu nhóm
+- Số dư của từng thành viên
+- Quan hệ nợ: ai nợ ai, bao nhiêu
 
-- Calculates who owes whom
-- Updates balances in real-time
-- Recalculates when new expenses are added
+**Lý do ưu tiên**
 
-**Justification**
+- Người dùng cần một màn hình duy nhất để nắm toàn cảnh
+- Thay thế cách theo dõi rời rạc qua chat/note
 
-This is the key value proposition of EasySplit.
-It eliminates confusion and reduces conflicts in group payments.
+**Tác động:** Cao  
+**Nỗ lực:** Thấp (UI + tổng hợp dữ liệu)
 
-**Impact**
+### 3.5 🕒 Lịch sử chi tiêu
 
-Very High – Core differentiator.
+**Mô tả**
+Hiển thị danh sách khoản chi gồm:
 
-**Effort**
+- Thời gian
+- Người thanh toán
+- Số tiền
+- Thành viên tham gia
 
-Medium – Requires backend logic for balance tracking.
+**Lý do ưu tiên**
 
-### 3.4 Debt Summary View
+- Tránh thất lạc thông tin
+- Hỗ trợ đối soát cuối kỳ nhanh và minh bạch
 
-**Description**
+**Tác động:** Cao  
+**Nỗ lực:** Trung bình (lưu trữ và truy vấn dữ liệu có cấu trúc)
 
-Provide a clear summary screen showing:
-- Total group spending
-- Each member’s balance
-- Who owes whom and how much
+---
 
-**Justification**
+## 4. ⏭️ Tính năng chưa đưa vào MVP
 
-Users need a centralized and transparent overview.
-This replaces scattered chat messages and manual notes.
+Các tính năng được chủ động để sau:
 
-**Impact**
+- Chia tiền tùy chỉnh theo phần trăm/số tiền
+- Dashboard thống kê, biểu đồ
+- Tích hợp thanh toán (ngân hàng/ví điện tử)
+- Xuất báo cáo Excel/PDF
+- Chat trong ứng dụng
+- Thông báo nâng cao
 
-High – Improves clarity and usability.
+**Lý do:**
 
-**Effort**
+- Nỗ lực phát triển cao
+- Chưa cần thiết để kiểm chứng giá trị cốt lõi
+- Có thể bổ sung từng bước dựa trên phản hồi người dùng
 
-Low – Mainly UI + data aggregation.
+---
 
-### 3.5 Expense History
+## 5. 📌 Tóm tắt phạm vi MVP
 
-**Description**
+MVP EasySplit bao gồm:
 
-Display:
+- Quản lý nhóm và thành viên
+- Tạo khoản chi chia đều
+- Tự động tính công nợ
+- Xem tổng quan số dư
+- Theo dõi lịch sử giao dịch
 
-- List of all expenses
-- Date and time
-- Payer
-- Amount
-- Participants
+Phạm vi này đảm bảo:
 
-**Justification**
-
-Prevents loss of information.
-Allows easy review during final settlement.
-
-**Impact**
-
-High – Ensures transparency and accountability.
-
-**Effort**
-
-Medium – Requires structured data storage.
-
-### 4. Features Excluded from MVP
-
-The following features are intentionally excluded from the first release:
-
-- Custom split with percentage or manual input
-- Charts and analytics dashboard
-- Online payment integration (banking / e-wallet)
-- Export to Excel/PDF
-- In-app chat
-- Advanced notifications
-
-Reason for Exclusion
-
-- Higher development effort
-- Not critical to validate the core value proposition
-- Can be added incrementally after user feedback
-
-### 5. MVP Scope Summary
-
-The MVP of EasySplit includes:
-
-- Group creation and member management
-- Expense creation (equal split)
-- Automatic debt calculation
-- Debt summary view
-- Expense history tracking
-
-This scope ensures:
-
-- The core problem is fully addressed
-- Development time is controlled
-- The product is demo-ready
-- The system is scalable for future enhancements
+- Giải quyết trọn vẹn bài toán cốt lõi
+- Kiểm soát tốt thời gian phát triển
+- Sẵn sàng demo và thu thập phản hồi
+- Có nền tảng mở rộng cho các phiên bản sau
